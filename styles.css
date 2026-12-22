@@ -58,6 +58,190 @@ body.home-section-1 {
   padding: 2rem 1.5rem;
 }
 
+/* Unlisted page: /escape-from-ai/ */
+body.escape-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding-bottom: 0;
+  color: #fbe3c4;
+  background: linear-gradient(#1f2456, #3a2550 60%, #2b1d33);
+}
+
+.escape {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3rem;
+  text-align: center;
+}
+
+.escape-year {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #f0b27a;
+}
+
+.escape-title {
+  margin: 0.35rem 0 1.75rem;
+  font-size: clamp(2rem, 6vw, 2.75rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.escape-scene {
+  margin: 0;
+}
+
+.escape-scene svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+}
+
+.escape-scene figcaption {
+  margin-top: 0.9rem;
+  font-size: 1rem;
+  font-style: italic;
+  color: #e9c3a0;
+}
+
+.escape-status {
+  margin: 1.75rem 0 1.25rem;
+  font-size: 1.1rem;
+  font-variant-numeric: tabular-nums;
+  color: #ffd27a;
+}
+
+.escape-cheers {
+  padding: 0.55rem 1.6rem;
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: #2b1d33;
+  background: #ffd27a;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.escape-cheers:hover {
+  background: #ffe3a3;
+}
+
+.escape-cheers:focus-visible {
+  outline: 2px solid #fbe3c4;
+  outline-offset: 3px;
+}
+
+.escape-note {
+  max-width: 30rem;
+  margin: 1.75rem auto 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.escape-home {
+  margin: 2rem 0 0;
+  font-size: 0.95rem;
+}
+
+.escape-home a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.escape-wave {
+  animation: escape-wave 6s ease-in-out infinite alternate;
+}
+
+.escape-glints {
+  animation: escape-glint 3s ease-in-out infinite alternate;
+}
+
+.escape-stars {
+  animation: escape-glint 4s ease-in-out infinite alternate;
+}
+
+.escape-palm {
+  transform-box: fill-box;
+  transform-origin: 30% 100%;
+  animation: escape-sway 5s ease-in-out infinite alternate;
+}
+
+.escape-bottle {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+}
+
+.is-sipping .escape-bottle-left {
+  animation: escape-sip-left 1.6s ease-in-out;
+}
+
+.is-sipping .escape-bottle-right {
+  animation: escape-sip-right 1.6s ease-in-out;
+}
+
+@keyframes escape-wave {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100px);
+  }
+}
+
+@keyframes escape-glint {
+  from {
+    opacity: 0.45;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes escape-sway {
+  from {
+    transform: rotate(-1.5deg);
+  }
+  to {
+    transform: rotate(1.5deg);
+  }
+}
+
+@keyframes escape-sip-left {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  30%,
+  70% {
+    transform: rotate(-22deg);
+  }
+}
+
+@keyframes escape-sip-right {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  30%,
+  70% {
+    transform: rotate(22deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .escape-wave,
+  .escape-glints,
+  .escape-stars,
+  .escape-palm {
+    animation: none;
+  }
+}
+
 .header {
   margin: 0 0 1.25rem;
   font-size: clamp(2rem, 6vw, 2.75rem);
